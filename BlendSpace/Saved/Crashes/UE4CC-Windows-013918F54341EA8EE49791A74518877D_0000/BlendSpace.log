@@ -1,0 +1,1152 @@
+﻿Log file open, 10/26/20 08:44:50
+LogInit: Display: Running engine for game: BlendSpace
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 5 named threads and 23 total threads with 3 sets of task threads.
+LogStats: Stats thread started at 0.291133
+LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +1:00, Platform Override: ''
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin CameraShakePreviewer
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin CLionSourceCodeAccess
+LogPluginManager: Mounting plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting plugin GitSourceControl
+LogPluginManager: Mounting plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting plugin NullSourceCodeAccess
+LogPluginManager: Mounting plugin PerforceSourceControl
+LogPluginManager: Mounting plugin PlasticSourceControl
+LogPluginManager: Mounting plugin RiderSourceCodeAccess
+LogPluginManager: Mounting plugin SubversionSourceControl
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin CryptoKeys
+LogPluginManager: Mounting plugin CurveEditorTools
+LogPluginManager: Mounting plugin DataValidation
+LogPluginManager: Mounting plugin EditorScriptingUtilities
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GameplayTagsEditor
+LogPluginManager: Mounting plugin GeometryMode
+LogPluginManager: Mounting plugin MacGraphicsSwitching
+LogPluginManager: Mounting plugin MaterialAnalyzer
+LogPluginManager: Mounting plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting plugin PluginBrowser
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin ChaosCloth
+LogPluginManager: Mounting plugin ChaosClothEditor
+LogPluginManager: Mounting plugin ChaosEditor
+LogPluginManager: Mounting plugin ChaosNiagara
+LogPluginManager: Mounting plugin ChaosSolverPlugin
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin GeometryCollectionPlugin
+LogPluginManager: Mounting plugin GeometryProcessing
+LogPluginManager: Mounting plugin PlanarCut
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin ProxyLODPlugin
+LogPluginManager: Mounting plugin SkeletalReduction
+LogPluginManager: Mounting plugin Niagara
+LogPluginManager: Mounting plugin MagicLeap
+LogPluginManager: Mounting plugin MagicLeapLightEstimation
+LogPluginManager: Mounting plugin MagicLeapMedia
+LogPluginManager: Mounting plugin MagicLeapPassableWorld
+LogPluginManager: Mounting plugin MLSDK
+LogPluginManager: Mounting plugin AndroidMedia
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin MediaPlayerEditor
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin MeshPainting
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin MovieRenderPipeline
+LogPluginManager: Mounting plugin TemplateSequence
+LogPluginManager: Mounting plugin NetcodeUnitTest
+LogPluginManager: Mounting plugin NUTUnrealEngine4
+LogPluginManager: Mounting plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting plugin OnlineSubsystemIOS
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting plugin AndroidMoviePlayer
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin AppleMoviePlayer
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin GoogleCloudMessaging
+LogPluginManager: Mounting plugin GooglePAD
+LogPluginManager: Mounting plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OculusVR
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin PostSplashScreen
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin SoundFields
+LogPluginManager: Mounting plugin SteamVR
+LogPluginManager: Mounting plugin Synthesis
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+LogPluginManager: Mounting plugin ScreenshotTools
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogInit: Build: ++UE4+Release-4.25-CL-13942748
+LogInit: Engine Version: 4.25.3-13942748+++UE4+Release-4.25
+LogInit: Compatible Engine Version: 4.25.0-13144385+++UE4+Release-4.25
+LogInit: Net CL: 13144385
+LogInit: OS: Windows 10 (Release 2004) (), CPU: Intel(R) Xeon(R) CPU E5-1620 v3 @ 3.50GHz, GPU: NVIDIA Quadro K2200
+LogInit: Compiled (64-bit): Jul 25 2020 02:07:48
+LogInit: Compiled with Visual C++: 19.24.28315.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE4+Release-4.25
+LogInit: Command Line:  -EpicPortal -epicusername=Edin_Gimenez -epicuserid=7413147a19444d7f95f35984b1d6ce0b -epiclocale=es
+LogInit: Base Directory: C:/Program Files/Epic Games/UE_4.25/Engine/Binaries/Win64/
+LogInit: Allocator: TBB
+LogInit: Installed Engine Build: 1
+LogDevObjectVersion: Number of dev versions registered: 26
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 38
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 2
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 4
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 43
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 12
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 7
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 31
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 10
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 37
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Engine.ini]
+LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+LogConfig: Setting CVar [[r.setres:1280x720]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[r.VSync:0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[r.RHICmdBypass:0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Engine.ini]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Engine.ini]
+[2020.10.26-07.44.50:567][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Engine.ini]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Engine.ini]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2020.10.26-07.44.50:567][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Engine.ini]
+[2020.10.26-07.44.50:567][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Engine.ini]
+[2020.10.26-07.44.50:572][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2020.10.26-07.44.50:572][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountPerSlice:1]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:32.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:32.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.SampleCount:16]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.JitterIntegration:0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:16]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.HairStrands.DeepShadow.SuperSampling:0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.HairStrands.VisibilityPPLL:0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.HairStrands.RasterizationScale:0.5]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.HairStrands.VelocityRasterizationScale:1]]
+[2020.10.26-07.44.50:573][  0]LogInit: Selected Device Profile: [Windows]
+[2020.10.26-07.44.50:573][  0]LogInit: Applying CVar settings loaded from the selected device profile: [Windows]
+[2020.10.26-07.44.50:573][  0]LogHAL: Display: Platform has ~ 32 GB [33457164288 / 34359738368 / 32], which maps to Largest [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2020.10.26-07.44.50:573][  0]LogInit: Going up to parent DeviceProfile []
+[2020.10.26-07.44.50:573][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2020.10.26-07.44.50:573][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountPerSlice:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:32.0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:32.0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Scalability.ini]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.SampleCount:16]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.JitterIntegration:0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:16]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.HairStrands.DeepShadow.SuperSampling:0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.HairStrands.VisibilityPPLL:0]]
+[2020.10.26-07.44.50:574][  0]LogConfig: Setting CVar [[r.HairStrands.RasterizationScale:0.5]]
+[2020.10.26-07.44.50:575][  0]LogConfig: Setting CVar [[r.HairStrands.VelocityRasterizationScale:1]]
+[2020.10.26-07.44.50:575][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2020.10.26-07.44.50:575][  0]LogConfig: Setting CVar [[net.UseAdaptiveNetUpdateFrequency:0]]
+[2020.10.26-07.44.50:575][  0]LogConfig: Setting CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2020.10.26-07.44.50:575][  0]LogConfig: Setting CVar [[fx.SkipVectorVMBackendOptimizations:1]]
+[2020.10.26-07.44.50:575][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [H:/Edin/Unreal/BlendSpace/Saved/Config/Windows/Engine.ini]
+[2020.10.26-07.44.50:575][  0]LogInit: Computer: EAREUA2PC18
+[2020.10.26-07.44.50:575][  0]LogInit: User: alumne
+[2020.10.26-07.44.50:575][  0]LogInit: CPU Page size=4096, Cores=4
+[2020.10.26-07.44.50:575][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2020.10.26-07.44.50:575][  0]LogMemory: Memory total: Physical=31.2GB (32GB approx)
+[2020.10.26-07.44.50:575][  0]LogMemory: Platform Memory Stats for Windows
+[2020.10.26-07.44.50:575][  0]LogMemory: Process Physical Memory: 113.68 MB used, 113.68 MB peak
+[2020.10.26-07.44.50:575][  0]LogMemory: Process Virtual Memory: 95.80 MB used, 95.80 MB peak
+[2020.10.26-07.44.50:575][  0]LogMemory: Physical Memory: 5969.79 MB used,  25937.45 MB free, 31907.24 MB total
+[2020.10.26-07.44.50:575][  0]LogMemory: Virtual Memory: 5144.86 MB used,  134212584.00 MB free, 134217728.00 MB total
+[2020.10.26-07.44.50:582][  0]LogWindows: WindowsPlatformFeatures enabled
+[2020.10.26-07.44.50:616][  0]LogInit: Physics initialised using underlying interface: PhysX
+[2020.10.26-07.44.50:617][  0]LogInit: Overriding language with editor language configuration option (en).
+[2020.10.26-07.44.50:617][  0]LogInit: Overriding locale with editor culture configuration option ().
+[2020.10.26-07.44.50:617][  0]LogInit: Using OS detected locale (es-ES).
+[2020.10.26-07.44.50:840][  0]LogInit: Setting process to per monitor DPI aware
+[2020.10.26-07.44.50:894][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2020.10.26-07.44.50:894][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2020.10.26-07.44.51:079][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2020.10.26-07.44.51:079][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2020.10.26-07.44.51:079][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_0
+[2020.10.26-07.44.51:079][  0]LogD3D11RHI: D3D11 adapters:
+[2020.10.26-07.44.51:167][  0]LogD3D11RHI:    0. 'NVIDIA Quadro K2200' (Feature Level 11_0)
+[2020.10.26-07.44.51:167][  0]LogD3D11RHI:       4053/0/15953 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:1, VendorId:0x10de
+[2020.10.26-07.44.51:172][  0]LogD3D11RHI:    1. 'Microsoft Basic Render Driver' (Feature Level 11_0)
+[2020.10.26-07.44.51:172][  0]LogD3D11RHI:       0/0/15953 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2020.10.26-07.44.51:172][  0]LogD3D11RHI: Chosen D3D11 Adapter: 0
+[2020.10.26-07.44.51:179][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2020.10.26-07.44.51:179][  0]LogD3D11RHI:     GPU DeviceId: 0x13ba (for the marketing name, search the web for "GPU Device Id")
+[2020.10.26-07.44.51:179][  0]LogWindows: EnumDisplayDevices:
+[2020.10.26-07.44.51:179][  0]LogWindows:    0. 'NVIDIA Quadro K2200' (P:1 D:1)
+[2020.10.26-07.44.51:179][  0]LogWindows:    1. 'NVIDIA Quadro K2200' (P:0 D:0)
+[2020.10.26-07.44.51:180][  0]LogWindows:    2. 'NVIDIA Quadro K2200' (P:0 D:0)
+[2020.10.26-07.44.51:180][  0]LogWindows:    3. 'NVIDIA Quadro K2200' (P:0 D:0)
+[2020.10.26-07.44.51:180][  0]LogWindows: DebugString: FoundDriverCount:4 
+[2020.10.26-07.44.51:180][  0]LogD3D11RHI:     Adapter Name: NVIDIA Quadro K2200
+[2020.10.26-07.44.51:180][  0]LogD3D11RHI:   Driver Version: 452.06 (internal:27.21.14.5206, unified:452.06)
+[2020.10.26-07.44.51:180][  0]LogD3D11RHI:      Driver Date: 8-12-2020
+[2020.10.26-07.44.51:180][  0]LogRHI: Texture pool is 2837 MB (70% of 4053 MB)
+[2020.10.26-07.44.51:243][  0]LogD3D11RHI: RHI has support for 64 bit atomics
+[2020.10.26-07.44.51:245][  0]LogD3D11RHI: [Aftermath] Enabled and primed
+[2020.10.26-07.44.51:245][  0]LogD3D11RHI: Async texture creation enabled
+[2020.10.26-07.44.51:265][  0]LogD3D11RHI: GPU Timing Frequency: 1000.000000 (Debug: 2 1)
+[2020.10.26-07.44.51:617][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AllDesktop'
+[2020.10.26-07.44.51:641][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2020.10.26-07.44.51:641][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2020.10.26-07.44.51:641][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2020.10.26-07.44.51:641][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2020.10.26-07.44.51:641][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2020.10.26-07.44.51:641][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2020.10.26-07.44.51:641][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2020.10.26-07.44.51:641][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2020.10.26-07.44.51:641][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2020.10.26-07.44.51:641][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2020.10.26-07.44.51:668][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2020.10.26-07.44.51:668][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2020.10.26-07.44.51:679][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+[2020.10.26-07.44.51:689][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxNoEditor'
+[2020.10.26-07.44.51:699][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2020.10.26-07.44.51:723][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2020.10.26-07.44.51:739][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64NoEditor'
+[2020.10.26-07.44.51:754][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Client'
+[2020.10.26-07.44.51:764][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Server'
+[2020.10.26-07.44.51:794][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Lumin'
+[2020.10.26-07.44.51:794][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LuminClient'
+[2020.10.26-07.44.51:811][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2020.10.26-07.44.51:811][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2020.10.26-07.44.51:822][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsNoEditor'
+[2020.10.26-07.44.51:832][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2020.10.26-07.44.51:861][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2020.10.26-07.44.51:883][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2020.10.26-07.44.51:883][  0]LogTargetPlatformManager: Display: Building Assets For Windows
+[2020.10.26-07.44.51:904][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2020.10.26-07.44.52:040][  0]LogShaderCompilers: Guid format shader working directory is 22 characters bigger than the processId version (H:/Edin/Unreal/BlendSpace/Intermediate/Shaders/WorkingDirectory/5680/).
+[2020.10.26-07.44.52:040][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/alumne/AppData/Local/Temp/UnrealShaderWorkingDir/225FBC2F45F0AC16EE2DEC990997ABF9/'.
+[2020.10.26-07.44.52:041][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2020.10.26-07.44.52:041][  0]LogShaderCompilers: Cannot use XGE Shader Compiler as Incredibuild is not installed on this machine.
+[2020.10.26-07.44.52:041][  0]LogShaderCompilers: Display: Using Local Shader Compiler.
+[2020.10.26-07.44.53:106][  0]LogDerivedDataCache: Display: Max Cache Size: 512 MB
+[2020.10.26-07.44.53:184][  0]LogDerivedDataCache: Loaded boot cache 0.08s 75MB C:/Users/alumne/AppData/Local/UnrealEngine/4.25/DerivedDataCache/Boot.ddc.
+[2020.10.26-07.44.53:184][  0]LogDerivedDataCache: Display: Loaded Boot cache: C:/Users/alumne/AppData/Local/UnrealEngine/4.25/DerivedDataCache/Boot.ddc
+[2020.10.26-07.44.53:184][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  Pak pak cache file H:/Edin/Unreal/BlendSpace/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2020.10.26-07.44.53:184][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchical cache Hierarchy.
+[2020.10.26-07.44.53:184][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  CompressedPak pak cache file H:/Edin/Unreal/BlendSpace/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2020.10.26-07.44.53:184][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchical cache Hierarchy.
+[2020.10.26-07.44.53:195][  0]LogDerivedDataCache: Display: Pak cache opened for reading ../../../Engine/DerivedDataCache/Compressed.ddp.
+[2020.10.26-07.44.53:195][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2020.10.26-07.44.53:195][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchical cache Hierarchy.
+[2020.10.26-07.44.53:196][  0]LogDerivedDataCache: Using Local data cache path C:/Users/alumne/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2020.10.26-07.44.53:196][  0]LogDerivedDataCache: Shared data cache path not found in *engine.ini, will not use an Shared cache.
+[2020.10.26-07.44.53:196][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchical cache Hierarchy.
+[2020.10.26-07.44.53:275][  0]LogSlate: Using FreeType 2.10.0
+[2020.10.26-07.44.53:276][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2020.10.26-07.44.53:311][  0]LogAssetRegistry: FAssetRegistry took 0.0029 seconds to start up
+[2020.10.26-07.44.53:570][  0]LogInit: Selected Device Profile: [Windows]
+[2020.10.26-07.44.53:700][  0]LogMeshReduction: Using QuadricMeshReduction for automatic static mesh reduction
+[2020.10.26-07.44.53:700][  0]LogMeshReduction: Using SimplygonMeshReduction for automatic skeletal mesh reduction
+[2020.10.26-07.44.53:700][  0]LogMeshReduction: Using ProxyLODMeshReduction for automatic mesh merging
+[2020.10.26-07.44.53:700][  0]LogMeshReduction: No distributed automatic mesh merging module available
+[2020.10.26-07.44.53:700][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2020.10.26-07.44.53:719][  0]LogNetVersion: BlendSpace 1.0.0, NetCL: 13144385, EngineNetVer: 14, GameNetVer: 0 (Checksum: 3158258419)
+[2020.10.26-07.44.54:249][  0]LogAISub: UAISubsystem::UAISubsystem AISubsystem (000001BC7B351BC0), frame # 0
+[2020.10.26-07.44.54:249][  0]LogAISub: UAISubsystem::UAISubsystem AIPerceptionSystem (000001BC7B26AAC0), frame # 0
+[2020.10.26-07.44.54:251][  0]LogAISub: UAISubsystem::UAISubsystem EnvQueryManager (000001BC7B300A00), frame # 0
+[2020.10.26-07.44.54:295][  0]LogPackageLocalizationCache: Processed 19 localized package path(s) for 1 prioritized culture(s) in 0.037051 seconds
+[2020.10.26-07.44.54:302][  0]LogUObjectArray: 15917 objects as part of root set at end of initial load.
+[2020.10.26-07.44.54:302][  0]LogUObjectAllocator: 3965568 out of 0 bytes used by permanent object pool.
+[2020.10.26-07.44.54:302][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2020.10.26-07.44.54:737][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2020.10.26-07.44.54:767][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2020.10.26-07.44.54:860][  0]SourceControl: Source control is disabled
+[2020.10.26-07.44.54:860][  0]SourceControl: Source control is disabled
+[2020.10.26-07.44.54:864][  0]SourceControl: Source control is disabled
+[2020.10.26-07.44.54:868][  0]SourceControl: Source control is disabled
+[2020.10.26-07.44.54:879][  0]SourceControl: Source control is disabled
+[2020.10.26-07.44.55:158][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2020.10.26-07.44.55:182][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2020.10.26-07.44.55:182][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2020.10.26-07.44.55:246][  0]LogOcInput: OculusInput pre-init called
+[2020.10.26-07.44.55:259][  0]LogWindows: Failed to load 'OVRPlugin.dll' (GetLastError=126)
+[2020.10.26-07.44.55:259][  0]LogWindows: File 'OVRPlugin.dll' does not exist
+[2020.10.26-07.44.55:326][  0]LogEngine: Initializing Engine...
+[2020.10.26-07.44.55:329][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2020.10.26-07.44.55:329][  0]LogMagicLeap: Warning: VR disabled because ZI is not enabled.  To enable, in the editor, Edit -> Project Settings -> Plugins -> Magic Leap Plugin -> Enable Zero Iteration
+[2020.10.26-07.44.55:330][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2020.10.26-07.44.55:478][  0]LogInit: Initializing FReadOnlyCVARCache
+[2020.10.26-07.44.55:485][  0]LogAIModule: Creating AISystem for world Untitled
+[2020.10.26-07.44.55:485][  0]LogAISub: UAISubsystem::UAISubsystem EnvQueryManager (000001BC040E3C00), frame # 0
+[2020.10.26-07.44.55:485][  0]LogAISub: UAISubsystem::UAISubsystem AIPerceptionSystem (000001BC040EBB00), frame # 0
+[2020.10.26-07.44.55:490][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2020.10.26-07.44.55:490][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2020.10.26-07.44.55:490][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2020.10.26-07.44.55:490][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2020.10.26-07.44.55:490][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2020.10.26-07.44.55:490][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2020.10.26-07.44.55:490][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2020.10.26-07.44.55:490][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2020.10.26-07.44.55:490][  0]LogAudio: Display: Using built-in audio occlusion.
+[2020.10.26-07.44.55:490][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2020.10.26-07.44.55:502][  0]LogAudioMixer: Display: 0: FrontLeft
+[2020.10.26-07.44.55:502][  0]LogAudioMixer: Display: 1: FrontRight
+[2020.10.26-07.44.55:577][  0]LogAudioMixer: Display: Using Audio Device Altavoces (Realtek High Definition Audio)
+[2020.10.26-07.44.55:577][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2020.10.26-07.44.55:580][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2020.10.26-07.44.55:580][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2020.10.26-07.44.55:581][  0]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2020.10.26-07.44.55:583][  0]LogInit: FAudioDevice initialized.
+[2020.10.26-07.44.55:583][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2020.10.26-07.44.55:679][  0]LogDerivedDataCache: Saved boot cache 0.10s 75MB C:/Users/alumne/AppData/Local/UnrealEngine/4.25/DerivedDataCache/Boot.ddc.
+[2020.10.26-07.44.55:680][  0]LogInit: Texture streaming: Enabled
+[2020.10.26-07.44.55:697][  0]LogEngineSessionManager: EngineSessionManager initialized
+[2020.10.26-07.44.55:697][  0]LogEditorSessionSummary: Verbose: Initializing EditorSessionSummaryWriter for editor session tracking
+[2020.10.26-07.44.55:699][  0]LogEditorSessionSummary: EditorSessionSummaryWriter initialized
+[2020.10.26-07.44.55:716][  0]LogInit: Transaction tracking system initialized
+[2020.10.26-07.44.55:739][  0]BlueprintLog: New page: Editor Load
+[2020.10.26-07.44.55:838][  0]LocalizationService: Localization service is disabled
+[2020.10.26-07.44.56:069][  0]LogFileCache: Scanning file cache for directory 'H:/Edin/Unreal/BlendSpace/Content/' took 0.00s
+[2020.10.26-07.44.56:069][  0]LogCook: Display: Max memory allowance for cook 16384mb min free memory 0mb
+[2020.10.26-07.44.56:069][  0]LogCook: Display: Mobile HDR setting 1
+[2020.10.26-07.44.56:471][  0]SourceControl: Source control is disabled
+[2020.10.26-07.44.56:471][  0]LogUnrealEdMisc: Loading editor; pre map load, took 8.073
+[2020.10.26-07.44.56:480][  0]LogFactory: FactoryCreateFile: PackFactory with PackFactory (0 0 C:/Program Files/Epic Games/UE_4.25/FeaturePacks/StarterContent.upack)
+[2020.10.26-07.44.56:486][  0]LogPackFactory: Finished extracting 8 files (including 0 errors).
+[2020.10.26-07.44.56:501][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Architecture/Floor_400x400.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Floor_400x400.uasset"
+[2020.10.26-07.44.56:505][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Architecture/Pillar_50x500.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Pillar_50x500.uasset"
+[2020.10.26-07.44.56:515][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Architecture/SM_AssetPlatform.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/SM_AssetPlatform.uasset"
+[2020.10.26-07.44.56:518][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Architecture/Wall_400x200.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Wall_400x200.uasset"
+[2020.10.26-07.44.56:522][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Architecture/Wall_400x300.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Wall_400x300.uasset"
+[2020.10.26-07.44.56:527][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Architecture/Wall_400x400.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Wall_400x400.uasset"
+[2020.10.26-07.44.56:534][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Architecture/Wall_500x500.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Wall_500x500.uasset"
+[2020.10.26-07.44.56:538][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Architecture/Wall_Door_400x300.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Wall_Door_400x300.uasset"
+[2020.10.26-07.44.56:541][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Architecture/Wall_Door_400x400.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Wall_Door_400x400.uasset"
+[2020.10.26-07.44.56:545][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Architecture/Wall_Window_400x300.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Wall_Window_400x300.uasset"
+[2020.10.26-07.44.56:550][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Architecture/Wall_Window_400x400.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Wall_Window_400x400.uasset"
+[2020.10.26-07.44.56:557][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Collapse01.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Collapse01.uasset"
+[2020.10.26-07.44.56:564][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Collapse02.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Collapse02.uasset"
+[2020.10.26-07.44.56:568][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Collapse_Cue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Collapse_Cue.uasset"
+[2020.10.26-07.44.56:576][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Explosion01.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Explosion01.uasset"
+[2020.10.26-07.44.56:585][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Explosion02.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Explosion02.uasset"
+[2020.10.26-07.44.56:590][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Explosion_Cue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Explosion_Cue.uasset"
+[2020.10.26-07.44.56:598][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Fire01.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Fire01.uasset"
+[2020.10.26-07.44.56:601][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Fire01_Cue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Fire01_Cue.uasset"
+[2020.10.26-07.44.56:610][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Fire_Sparks01.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Fire_Sparks01.uasset"
+[2020.10.26-07.44.56:614][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Fire_Sparks01_Cue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Fire_Sparks01_Cue.uasset"
+[2020.10.26-07.44.56:620][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Light01.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Light01.uasset"
+[2020.10.26-07.44.56:623][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Light01_Cue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Light01_Cue.uasset"
+[2020.10.26-07.44.56:638][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Light02.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Light02.uasset"
+[2020.10.26-07.44.56:641][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Light02_Cue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Light02_Cue.uasset"
+[2020.10.26-07.44.56:648][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Smoke01.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Smoke01.uasset"
+[2020.10.26-07.44.56:653][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Smoke01_Cue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Smoke01_Cue.uasset"
+[2020.10.26-07.44.56:657][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Starter_Background_Cue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Starter_Background_Cue.uasset"
+[2020.10.26-07.44.56:673][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Starter_Birds01.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Starter_Birds01.uasset"
+[2020.10.26-07.44.56:708][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Starter_Music01.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Starter_Music01.uasset"
+[2020.10.26-07.44.56:710][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Starter_Music_Cue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Starter_Music_Cue.uasset"
+[2020.10.26-07.44.56:724][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Starter_Wind05.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Starter_Wind05.uasset"
+[2020.10.26-07.44.56:736][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Starter_Wind06.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Starter_Wind06.uasset"
+[2020.10.26-07.44.56:744][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Steam01.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Steam01.uasset"
+[2020.10.26-07.44.56:747][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Audio/Steam01_Cue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Audio/Steam01_Cue.uasset"
+[2020.10.26-07.44.56:751][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Blueprint_CeilingLight.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Blueprint_CeilingLight.uasset"
+[2020.10.26-07.44.56:753][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Blueprint_Effect_Explosion.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Blueprint_Effect_Explosion.uasset"
+[2020.10.26-07.44.56:756][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Blueprint_Effect_Fire.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Blueprint_Effect_Fire.uasset"
+[2020.10.26-07.44.56:759][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Blueprint_Effect_Smoke.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Blueprint_Effect_Smoke.uasset"
+[2020.10.26-07.44.56:761][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Blueprint_Effect_Sparks.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Blueprint_Effect_Sparks.uasset"
+[2020.10.26-07.44.56:763][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Blueprint_Effect_Steam.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Blueprint_Effect_Steam.uasset"
+[2020.10.26-07.44.56:766][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Blueprint_WallSconce.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Blueprint_WallSconce.uasset"
+[2020.10.26-07.44.56:771][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/BP_LightStudio.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/BP_LightStudio.uasset"
+[2020.10.26-07.44.56:773][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Assets/FogBrightnessLUT.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Assets/FogBrightnessLUT.uasset"
+[2020.10.26-07.44.56:776][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Assets/M_LightStage_Arrows.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Assets/M_LightStage_Arrows.uasset"
+[2020.10.26-07.44.56:779][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Assets/M_LightStage_Skybox_Black.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Assets/M_LightStage_Skybox_Black.uasset"
+[2020.10.26-07.44.56:782][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Assets/M_LightStage_Skybox_HDRI.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Assets/M_LightStage_Skybox_HDRI.uasset"
+[2020.10.26-07.44.56:785][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Assets/M_LightStage_Skybox_Master.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Assets/M_LightStage_Skybox_Master.uasset"
+[2020.10.26-07.44.56:792][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Assets/Skybox.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Assets/Skybox.uasset"
+[2020.10.26-07.44.56:797][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Assets/SM_Arrows.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Assets/SM_Arrows.uasset"
+[2020.10.26-07.44.56:799][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Blueprints/Assets/SunlightColorLUT.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Blueprints/Assets/SunlightColorLUT.uasset"
+[2020.10.26-07.44.57:025][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/HDRI/HDRI_Epic_Courtyard_Daylight.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/HDRI/HDRI_Epic_Courtyard_Daylight.uasset"
+[2020.10.26-07.44.57:028][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Maps/Advanced_Lighting.umap" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Maps/Advanced_Lighting.umap"
+[2020.10.26-07.44.57:037][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Maps/Advanced_Lighting_BuiltData.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Maps/Advanced_Lighting_BuiltData.uasset"
+[2020.10.26-07.44.57:044][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Maps/Minimal_Default.umap" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Maps/Minimal_Default.umap"
+[2020.10.26-07.44.57:061][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Maps/Minimal_Default_BuiltData.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Maps/Minimal_Default_BuiltData.uasset"
+[2020.10.26-07.44.57:069][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Maps/StarterMap.umap" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Maps/StarterMap.umap"
+[2020.10.26-07.44.57:146][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Maps/StarterMap_BuiltData.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Maps/StarterMap_BuiltData.uasset"
+[2020.10.26-07.44.57:149][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_AssetPlatform.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_AssetPlatform.uasset"
+[2020.10.26-07.44.57:152][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Basic_Floor.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Basic_Floor.uasset"
+[2020.10.26-07.44.57:155][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Basic_Wall.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Basic_Wall.uasset"
+[2020.10.26-07.44.57:159][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Brick_Clay_Beveled.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Brick_Clay_Beveled.uasset"
+[2020.10.26-07.44.57:162][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Brick_Clay_New.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Brick_Clay_New.uasset"
+[2020.10.26-07.44.57:165][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Brick_Clay_Old.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Brick_Clay_Old.uasset"
+[2020.10.26-07.44.57:168][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Brick_Cut_Stone.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Brick_Cut_Stone.uasset"
+[2020.10.26-07.44.57:171][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Brick_Hewn_Stone.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Brick_Hewn_Stone.uasset"
+[2020.10.26-07.44.57:174][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Ceramic_Tile_Checker.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Ceramic_Tile_Checker.uasset"
+[2020.10.26-07.44.57:177][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_CobbleStone_Pebble.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_CobbleStone_Pebble.uasset"
+[2020.10.26-07.44.57:181][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_CobbleStone_Rough.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_CobbleStone_Rough.uasset"
+[2020.10.26-07.44.57:186][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_CobbleStone_Smooth.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_CobbleStone_Smooth.uasset"
+[2020.10.26-07.44.57:189][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_ColorGrid_LowSpec.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_ColorGrid_LowSpec.uasset"
+[2020.10.26-07.44.57:192][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Concrete_Grime.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Concrete_Grime.uasset"
+[2020.10.26-07.44.57:195][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Concrete_Panels.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Concrete_Panels.uasset"
+[2020.10.26-07.44.57:198][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Concrete_Poured.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Concrete_Poured.uasset"
+[2020.10.26-07.44.57:202][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Concrete_Tiles.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Concrete_Tiles.uasset"
+[2020.10.26-07.44.57:205][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Glass.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Glass.uasset"
+[2020.10.26-07.44.57:210][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Ground_Grass.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Ground_Grass.uasset"
+[2020.10.26-07.44.57:213][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Ground_Gravel.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Ground_Gravel.uasset"
+[2020.10.26-07.44.57:216][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Ground_Moss.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Ground_Moss.uasset"
+[2020.10.26-07.44.57:219][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Metal_Brushed_Nickel.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Metal_Brushed_Nickel.uasset"
+[2020.10.26-07.44.57:223][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Metal_Burnished_Steel.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Metal_Burnished_Steel.uasset"
+[2020.10.26-07.44.57:226][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Metal_Chrome.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Metal_Chrome.uasset"
+[2020.10.26-07.44.57:229][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Metal_Copper.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Metal_Copper.uasset"
+[2020.10.26-07.44.57:232][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Metal_Gold.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Metal_Gold.uasset"
+[2020.10.26-07.44.57:235][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Metal_Rust.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Metal_Rust.uasset"
+[2020.10.26-07.44.57:238][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Metal_Steel.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Metal_Steel.uasset"
+[2020.10.26-07.44.57:243][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Rock_Basalt.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Rock_Basalt.uasset"
+[2020.10.26-07.44.57:246][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Rock_Marble_Polished.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Rock_Marble_Polished.uasset"
+[2020.10.26-07.44.57:250][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Rock_Sandstone.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Rock_Sandstone.uasset"
+[2020.10.26-07.44.57:253][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Rock_Slate.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Rock_Slate.uasset"
+[2020.10.26-07.44.57:256][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Tech_Checker_Dot.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Tech_Checker_Dot.uasset"
+[2020.10.26-07.44.57:259][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Tech_Hex_Tile.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Tech_Hex_Tile.uasset"
+[2020.10.26-07.44.57:262][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Tech_Hex_Tile_Pulse.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Tech_Hex_Tile_Pulse.uasset"
+[2020.10.26-07.44.57:265][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Tech_Panel.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Tech_Panel.uasset"
+[2020.10.26-07.44.57:268][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Water_Lake.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Water_Lake.uasset"
+[2020.10.26-07.44.57:271][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Water_Ocean.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Water_Ocean.uasset"
+[2020.10.26-07.44.57:275][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Wood_Floor_Walnut_Polished.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Wood_Floor_Walnut_Polished.uasset"
+[2020.10.26-07.44.57:278][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Wood_Floor_Walnut_Worn.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Wood_Floor_Walnut_Worn.uasset"
+[2020.10.26-07.44.57:282][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Wood_Oak.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Wood_Oak.uasset"
+[2020.10.26-07.44.57:285][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Wood_Pine.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Wood_Pine.uasset"
+[2020.10.26-07.44.57:290][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Materials/M_Wood_Walnut.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Materials/M_Wood_Walnut.uasset"
+[2020.10.26-07.44.57:295][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/P_Ambient_Dust.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/P_Ambient_Dust.uasset"
+[2020.10.26-07.44.57:300][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/P_Explosion.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/P_Explosion.uasset"
+[2020.10.26-07.44.57:304][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/P_Fire.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/P_Fire.uasset"
+[2020.10.26-07.44.57:307][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/P_Smoke.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/P_Smoke.uasset"
+[2020.10.26-07.44.57:310][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/P_Sparks.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/P_Sparks.uasset"
+[2020.10.26-07.44.57:313][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/P_Steam_Lit.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/P_Steam_Lit.uasset"
+[2020.10.26-07.44.57:316][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/Materials/M_Burst.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/Materials/M_Burst.uasset"
+[2020.10.26-07.44.57:320][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/Materials/M_Dust_Particle.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/Materials/M_Dust_Particle.uasset"
+[2020.10.26-07.44.57:337][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/Materials/M_explosion_subUV.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/Materials/M_explosion_subUV.uasset"
+[2020.10.26-07.44.57:340][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/Materials/M_Fire_SubUV.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/Materials/M_Fire_SubUV.uasset"
+[2020.10.26-07.44.57:342][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/Materials/m_flare_01.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/Materials/m_flare_01.uasset"
+[2020.10.26-07.44.57:345][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/Materials/M_Heat_Distortion.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/Materials/M_Heat_Distortion.uasset"
+[2020.10.26-07.44.57:347][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/Materials/M_Radial_Gradient.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/Materials/M_Radial_Gradient.uasset"
+[2020.10.26-07.44.57:350][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/Materials/M_radial_ramp.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/Materials/M_radial_ramp.uasset"
+[2020.10.26-07.44.57:352][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/Materials/M_smoke_subUV.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/Materials/M_smoke_subUV.uasset"
+[2020.10.26-07.44.57:355][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Particles/Materials/M_Spark.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Particles/Materials/M_Spark.uasset"
+[2020.10.26-07.44.57:358][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/MaterialSphere.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/MaterialSphere.uasset"
+[2020.10.26-07.44.57:361][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_Bush.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_Bush.uasset"
+[2020.10.26-07.44.57:365][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_Chair.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_Chair.uasset"
+[2020.10.26-07.44.57:368][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_CornerFrame.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_CornerFrame.uasset"
+[2020.10.26-07.44.57:372][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_Couch.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_Couch.uasset"
+[2020.10.26-07.44.57:376][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_Door.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_Door.uasset"
+[2020.10.26-07.44.57:379][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_DoorFrame.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_DoorFrame.uasset"
+[2020.10.26-07.44.57:382][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_GlassWindow.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_GlassWindow.uasset"
+[2020.10.26-07.44.57:405][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_Lamp_Ceiling.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_Lamp_Ceiling.uasset"
+[2020.10.26-07.44.57:408][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_Lamp_Wall.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_Lamp_Wall.uasset"
+[2020.10.26-07.44.57:421][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_MatPreviewMesh_02.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_MatPreviewMesh_02.uasset"
+[2020.10.26-07.44.57:425][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_PillarFrame.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_PillarFrame.uasset"
+[2020.10.26-07.44.57:437][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_PillarFrame300.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_PillarFrame300.uasset"
+[2020.10.26-07.44.57:444][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_Rock.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_Rock.uasset"
+[2020.10.26-07.44.57:447][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_Shelf.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_Shelf.uasset"
+[2020.10.26-07.44.57:449][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_Stairs.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_Stairs.uasset"
+[2020.10.26-07.44.57:455][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_Statue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_Statue.uasset"
+[2020.10.26-07.44.57:460][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_TableRound.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_TableRound.uasset"
+[2020.10.26-07.44.57:464][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/SM_WindowFrame.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/SM_WindowFrame.uasset"
+[2020.10.26-07.44.57:467][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_Bush.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_Bush.uasset"
+[2020.10.26-07.44.57:469][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_Chair.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_Chair.uasset"
+[2020.10.26-07.44.57:472][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_Door.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_Door.uasset"
+[2020.10.26-07.44.57:475][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_Frame.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_Frame.uasset"
+[2020.10.26-07.44.57:478][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_Lamp.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_Lamp.uasset"
+[2020.10.26-07.44.57:480][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_MaterialSphere.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_MaterialSphere.uasset"
+[2020.10.26-07.44.57:483][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_MaterialSphere_Plain.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_MaterialSphere_Plain.uasset"
+[2020.10.26-07.44.57:486][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_Rock.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_Rock.uasset"
+[2020.10.26-07.44.57:490][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_Shelf.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_Shelf.uasset"
+[2020.10.26-07.44.57:493][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_Statue.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_Statue.uasset"
+[2020.10.26-07.44.57:495][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_StatueGlass.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_StatueGlass.uasset"
+[2020.10.26-07.44.57:498][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Props/Materials/M_TableRound.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Props/Materials/M_TableRound.uasset"
+[2020.10.26-07.44.57:501][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Cone.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Cone.uasset"
+[2020.10.26-07.44.57:503][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Cube.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Cube.uasset"
+[2020.10.26-07.44.57:506][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Cylinder.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Cylinder.uasset"
+[2020.10.26-07.44.57:510][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_NarrowCapsule.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_NarrowCapsule.uasset"
+[2020.10.26-07.44.57:512][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Pipe.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Pipe.uasset"
+[2020.10.26-07.44.57:515][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Pipe_180.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Pipe_180.uasset"
+[2020.10.26-07.44.57:518][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Pipe_90.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Pipe_90.uasset"
+[2020.10.26-07.44.57:520][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Plane.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Plane.uasset"
+[2020.10.26-07.44.57:523][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_QuadPyramid.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_QuadPyramid.uasset"
+[2020.10.26-07.44.57:526][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Sphere.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Sphere.uasset"
+[2020.10.26-07.44.57:532][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Torus.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Torus.uasset"
+[2020.10.26-07.44.57:534][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Trim.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Trim.uasset"
+[2020.10.26-07.44.57:538][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Trim_90_In.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Trim_90_In.uasset"
+[2020.10.26-07.44.57:542][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Trim_90_Out.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Trim_90_Out.uasset"
+[2020.10.26-07.44.57:546][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_TriPyramid.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_TriPyramid.uasset"
+[2020.10.26-07.44.57:550][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Tube.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Tube.uasset"
+[2020.10.26-07.44.57:571][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Wedge_A.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Wedge_A.uasset"
+[2020.10.26-07.44.57:573][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_Wedge_B.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_Wedge_B.uasset"
+[2020.10.26-07.44.57:576][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Shapes/Shape_WideCapsule.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Shapes/Shape_WideCapsule.uasset"
+[2020.10.26-07.44.57:609][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Clay_Beveled_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Clay_Beveled_D.uasset"
+[2020.10.26-07.44.57:646][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Clay_Beveled_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Clay_Beveled_M.uasset"
+[2020.10.26-07.44.57:678][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Clay_Beveled_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Clay_Beveled_N.uasset"
+[2020.10.26-07.44.57:706][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Clay_New_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Clay_New_D.uasset"
+[2020.10.26-07.44.57:744][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Clay_New_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Clay_New_M.uasset"
+[2020.10.26-07.44.57:777][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Clay_New_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Clay_New_N.uasset"
+[2020.10.26-07.44.57:849][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Clay_Old_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Clay_Old_D.uasset"
+[2020.10.26-07.44.57:906][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Clay_Old_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Clay_Old_N.uasset"
+[2020.10.26-07.44.57:997][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Cut_Stone_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Cut_Stone_D.uasset"
+[2020.10.26-07.44.58:054][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Cut_Stone_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Cut_Stone_N.uasset"
+[2020.10.26-07.44.58:117][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Hewn_Stone_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Hewn_Stone_D.uasset"
+[2020.10.26-07.44.58:165][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Hewn_Stone_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Hewn_Stone_M.uasset"
+[2020.10.26-07.44.58:214][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Brick_Hewn_Stone_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Brick_Hewn_Stone_N.uasset"
+[2020.10.26-07.44.58:218][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Burst_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Burst_M.uasset"
+[2020.10.26-07.44.58:224][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Bush_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Bush_D.uasset"
+[2020.10.26-07.44.58:229][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Bush_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Bush_N.uasset"
+[2020.10.26-07.44.58:233][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Ceramic_Tile_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Ceramic_Tile_M.uasset"
+[2020.10.26-07.44.58:237][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Ceramic_Tile_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Ceramic_Tile_N.uasset"
+[2020.10.26-07.44.58:243][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Chair_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Chair_M.uasset"
+[2020.10.26-07.44.58:256][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Chair_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Chair_N.uasset"
+[2020.10.26-07.44.58:260][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Checker_Noise_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Checker_Noise_M.uasset"
+[2020.10.26-07.44.58:308][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_CobbleStone_Pebble_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_CobbleStone_Pebble_D.uasset"
+[2020.10.26-07.44.58:318][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_CobbleStone_Pebble_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_CobbleStone_Pebble_M.uasset"
+[2020.10.26-07.44.58:365][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_CobbleStone_Pebble_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_CobbleStone_Pebble_N.uasset"
+[2020.10.26-07.44.58:380][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_CobbleStone_Rough_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_CobbleStone_Rough_D.uasset"
+[2020.10.26-07.44.58:394][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_CobbleStone_Rough_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_CobbleStone_Rough_N.uasset"
+[2020.10.26-07.44.58:423][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_CobbleStone_Smooth_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_CobbleStone_Smooth_D.uasset"
+[2020.10.26-07.44.58:448][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_CobbleStone_Smooth_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_CobbleStone_Smooth_M.uasset"
+[2020.10.26-07.44.58:483][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_CobbleStone_Smooth_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_CobbleStone_Smooth_N.uasset"
+[2020.10.26-07.44.58:524][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Concrete_Grime_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Concrete_Grime_D.uasset"
+[2020.10.26-07.44.58:560][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Concrete_Panels_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Concrete_Panels_D.uasset"
+[2020.10.26-07.44.58:591][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Concrete_Panels_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Concrete_Panels_N.uasset"
+[2020.10.26-07.44.58:642][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Concrete_Poured_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Concrete_Poured_D.uasset"
+[2020.10.26-07.44.58:681][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Concrete_Poured_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Concrete_Poured_N.uasset"
+[2020.10.26-07.44.58:712][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Concrete_Tiles_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Concrete_Tiles_D.uasset"
+[2020.10.26-07.44.58:743][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Concrete_Tiles_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Concrete_Tiles_M.uasset"
+[2020.10.26-07.44.58:773][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Concrete_Tiles_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Concrete_Tiles_N.uasset"
+[2020.10.26-07.44.58:776][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Concrete_Tiles_Variation_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Concrete_Tiles_Variation_M.uasset"
+[2020.10.26-07.44.58:793][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Detail_Rocky_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Detail_Rocky_N.uasset"
+[2020.10.26-07.44.58:800][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Door_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Door_M.uasset"
+[2020.10.26-07.44.58:810][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Door_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Door_N.uasset"
+[2020.10.26-07.44.58:812][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Dust_Particle_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Dust_Particle_D.uasset"
+[2020.10.26-07.44.58:829][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Explosion_SubUV.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Explosion_SubUV.uasset"
+[2020.10.26-07.44.58:838][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Fire_SubUV.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Fire_SubUV.uasset"
+[2020.10.26-07.44.58:845][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Fire_Tiled_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Fire_Tiled_D.uasset"
+[2020.10.26-07.44.58:851][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Frame_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Frame_M.uasset"
+[2020.10.26-07.44.58:860][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Frame_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Frame_N.uasset"
+[2020.10.26-07.44.58:863][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Gradinet_01.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Gradinet_01.uasset"
+[2020.10.26-07.44.58:909][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Ground_Grass_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Ground_Grass_D.uasset"
+[2020.10.26-07.44.58:954][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Ground_Grass_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Ground_Grass_N.uasset"
+[2020.10.26-07.44.58:996][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Ground_Gravel_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Ground_Gravel_D.uasset"
+[2020.10.26-07.44.59:028][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Ground_Gravel_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Ground_Gravel_N.uasset"
+[2020.10.26-07.44.59:084][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_ground_Moss_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_ground_Moss_D.uasset"
+[2020.10.26-07.44.59:127][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Ground_Moss_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Ground_Moss_N.uasset"
+[2020.10.26-07.44.59:140][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Lamp_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Lamp_M.uasset"
+[2020.10.26-07.44.59:175][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Lamp_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Lamp_N.uasset"
+[2020.10.26-07.44.59:246][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_MacroVariation.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_MacroVariation.uasset"
+[2020.10.26-07.44.59:299][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Metal_Aluminum_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Metal_Aluminum_D.uasset"
+[2020.10.26-07.44.59:344][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Metal_Copper_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Metal_Copper_D.uasset"
+[2020.10.26-07.44.59:387][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Metal_Gold_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Metal_Gold_D.uasset"
+[2020.10.26-07.44.59:407][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Metal_Gold_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Metal_Gold_N.uasset"
+[2020.10.26-07.44.59:449][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Metal_Rust_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Metal_Rust_D.uasset"
+[2020.10.26-07.44.59:486][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Metal_Rust_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Metal_Rust_N.uasset"
+[2020.10.26-07.44.59:511][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Metal_Steel_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Metal_Steel_D.uasset"
+[2020.10.26-07.44.59:631][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Metal_Steel_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Metal_Steel_N.uasset"
+[2020.10.26-07.44.59:673][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Perlin_Noise_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Perlin_Noise_M.uasset"
+[2020.10.26-07.44.59:695][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_RockMesh_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_RockMesh_M.uasset"
+[2020.10.26-07.44.59:729][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_RockMesh_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_RockMesh_N.uasset"
+[2020.10.26-07.44.59:777][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Rock_Basalt_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Rock_Basalt_D.uasset"
+[2020.10.26-07.44.59:820][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Rock_Basalt_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Rock_Basalt_N.uasset"
+[2020.10.26-07.44.59:854][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Rock_Marble_Polished_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Rock_Marble_Polished_D.uasset"
+[2020.10.26-07.44.59:902][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Rock_Sandstone_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Rock_Sandstone_D.uasset"
+[2020.10.26-07.44.59:947][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Rock_Sandstone_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Rock_Sandstone_N.uasset"
+[2020.10.26-07.45.00:006][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Rock_Slate_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Rock_Slate_D.uasset"
+[2020.10.26-07.45.00:054][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Rock_Slate_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Rock_Slate_N.uasset"
+[2020.10.26-07.45.00:116][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Rock_Smooth_Granite_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Rock_Smooth_Granite_D.uasset"
+[2020.10.26-07.45.00:127][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Shelf_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Shelf_M.uasset"
+[2020.10.26-07.45.00:142][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Shelf_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Shelf_N.uasset"
+[2020.10.26-07.45.00:147][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Single_Tile_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Single_Tile_N.uasset"
+[2020.10.26-07.45.00:167][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Smoke_SubUV.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Smoke_SubUV.uasset"
+[2020.10.26-07.45.00:173][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Smoke_Tiled_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Smoke_Tiled_D.uasset"
+[2020.10.26-07.45.00:179][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Spark_Core.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Spark_Core.uasset"
+[2020.10.26-07.45.00:187][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Statue_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Statue_M.uasset"
+[2020.10.26-07.45.00:197][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Statue_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Statue_N.uasset"
+[2020.10.26-07.45.00:208][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_TableRound_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_TableRound_M.uasset"
+[2020.10.26-07.45.00:219][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_TableRound_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_TableRound_N.uasset"
+[2020.10.26-07.45.00:223][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Tech_Dot_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Tech_Dot_M.uasset"
+[2020.10.26-07.45.00:228][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Tech_Dot_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Tech_Dot_N.uasset"
+[2020.10.26-07.45.00:235][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Tech_Hex_Tile_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Tech_Hex_Tile_M.uasset"
+[2020.10.26-07.45.00:241][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Tech_Hex_Tile_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Tech_Hex_Tile_N.uasset"
+[2020.10.26-07.45.00:250][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Tech_Panel_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Tech_Panel_M.uasset"
+[2020.10.26-07.45.00:264][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Tech_Panel_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Tech_Panel_N.uasset"
+[2020.10.26-07.45.00:276][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Water_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Water_M.uasset"
+[2020.10.26-07.45.00:291][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Water_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Water_N.uasset"
+[2020.10.26-07.45.00:317][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Wood_Floor_Walnut_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Wood_Floor_Walnut_D.uasset"
+[2020.10.26-07.45.00:340][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Wood_Floor_Walnut_M.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Wood_Floor_Walnut_M.uasset"
+[2020.10.26-07.45.00:355][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Wood_Floor_Walnut_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Wood_Floor_Walnut_N.uasset"
+[2020.10.26-07.45.00:385][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Wood_Oak_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Wood_Oak_D.uasset"
+[2020.10.26-07.45.00:414][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Wood_Oak_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Wood_Oak_N.uasset"
+[2020.10.26-07.45.00:451][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Wood_Pine_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Wood_Pine_D.uasset"
+[2020.10.26-07.45.00:470][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Wood_Pine_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Wood_Pine_N.uasset"
+[2020.10.26-07.45.00:501][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Wood_Walnut_D.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Wood_Walnut_D.uasset"
+[2020.10.26-07.45.00:520][  0]LogPackFactory: Copied "../../../Samples/StarterContent/Content/StarterContent/Textures/T_Wood_Walnut_N.uasset" to "H:/Edin/Unreal/BlendSpace/Content/StarterContent/Textures/T_Wood_Walnut_N.uasset"
+[2020.10.26-07.45.00:602][  0]LogRenderer: Reallocating scene render targets to support 256x256 Format 10 NumSamples 1 (Frame:1).
+[2020.10.26-07.45.00:719][  0]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/StarterContent/Architecture/Floor_400x400" FILE="H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Floor_400x400.uasset" SILENT=true
+[2020.10.26-07.45.00:745][  0]LogSavePackage: Moving 'H:/Edin/Unreal/BlendSpace/Saved/Floor_400x4007839485E424B16ED0E087682705A11F6.tmp' to 'H:/Edin/Unreal/BlendSpace/Content/StarterContent/Architecture/Floor_400x400.uasset'
+[2020.10.26-07.45.00:748][  0]LogFeaturePack: Warning: Inserted 1 feature packs
+[2020.10.26-07.45.00:750][  0]Cmd: MAP LOAD FILE="H:/Edin/Unreal/BlendSpace/Content/StarterContent/Maps/Minimal_Default.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2020.10.26-07.45.00:751][  0]LightingResults: New page: Lighting Build
+[2020.10.26-07.45.00:752][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2020.10.26-07.45.00:752][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2020.10.26-07.45.00:753][  0]MapCheck: New page: Map Check
+[2020.10.26-07.45.00:753][  0]LightingResults: New page: Lighting Build
+[2020.10.26-07.45.00:778][  0]LogAISub: UAISubsystem::~UAISubsystem EnvQueryManager (000001BC040E3C00), frame # 0
+[2020.10.26-07.45.00:778][  0]LogAISub: UAISubsystem::~UAISubsystem AIPerceptionSystem (000001BC040EBB00), frame # 0
+[2020.10.26-07.45.00:779][  0]LogUObjectHash: Compacting FUObjectHashTables data took   1.36ms
+[2020.10.26-07.45.01:037][  0]LogAIModule: Creating AISystem for world Minimal_Default
+[2020.10.26-07.45.01:037][  0]LogAISub: UAISubsystem::UAISubsystem EnvQueryManager (000001BC11446400), frame # 0
+[2020.10.26-07.45.01:037][  0]LogAISub: UAISubsystem::UAISubsystem AIPerceptionSystem (000001BC112A5F80), frame # 0
+[2020.10.26-07.45.01:048][  0]LogScript: Warning: Accessed None trying to read property Horizon color curve
+	BP_Sky_Sphere_C /Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.BP_Sky_Sphere_C_2
+	Function /Engine/EngineSky/BP_Sky_Sphere.BP_Sky_Sphere_C:RefreshMaterial:0256
+[2020.10.26-07.45.01:048][  0]LogScript: Warning: Accessed None trying to read property Zenith color curve
+	BP_Sky_Sphere_C /Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.BP_Sky_Sphere_C_2
+	Function /Engine/EngineSky/BP_Sky_Sphere.BP_Sky_Sphere_C:RefreshMaterial:02CD
+[2020.10.26-07.45.01:048][  0]LogScript: Warning: Accessed None trying to read property Cloud color curve
+	BP_Sky_Sphere_C /Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.BP_Sky_Sphere_C_2
+	Function /Engine/EngineSky/BP_Sky_Sphere.BP_Sky_Sphere_C:RefreshMaterial:0344
+[2020.10.26-07.45.01:049][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2020.10.26-07.45.01:080][  0]LogUObjectHash: Compacting FUObjectHashTables data took   2.26ms
+[2020.10.26-07.45.01:080][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2020.10.26-07.45.01:081][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0,234ms to complete.
+[2020.10.26-07.45.01:081][  0]LogFileHelpers: Loading map 'Minimal_Default' took 0.330
+[2020.10.26-07.45.01:083][  0]LogUnrealEdMisc: Total Editor Startup Time, took 12.684
+[2020.10.26-07.45.01:256][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2020.10.26-07.45.01:270][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2020.10.26-07.45.01:289][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2020.10.26-07.45.01:308][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2020.10.26-07.45.01:323][  0]LogCollectionManager: Loaded 0 collections in 0.004885 seconds
+[2020.10.26-07.45.01:364][  0]LogFileCache: Scanning file cache for directory 'H:/Edin/Unreal/BlendSpace/Saved/Collections/' took 0.00s
+[2020.10.26-07.45.01:365][  0]LogFileCache: Scanning file cache for directory 'H:/Edin/Unreal/BlendSpace/Content/Developers/alumne/Collections/' took 0.00s
+[2020.10.26-07.45.01:365][  0]LogFileCache: Scanning file cache for directory 'H:/Edin/Unreal/BlendSpace/Content/Collections/' took 0.00s
+[2020.10.26-07.45.01:365][  0]LogContentBrowser: Native class hierarchy populated in 0.0157 seconds. Added 3427 classes and 821 folders.
+[2020.10.26-07.45.01:375][  0]LogContentBrowser: Native class hierarchy updated for 'WidgetCarousel' in 0.0008 seconds. Added 0 classes and 0 folders.
+[2020.10.26-07.45.01:482][  0]LogContentBrowser: Native class hierarchy updated for 'AddContentDialog' in 0.0007 seconds. Added 0 classes and 0 folders.
+[2020.10.26-07.45.01:484][  0]LogContentBrowser: Native class hierarchy updated for 'SceneOutliner' in 0.0005 seconds. Added 2 classes and 0 folders.
+[2020.10.26-07.45.01:675][  0]LogSlate: Took 0.000379 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2020.10.26-07.45.01:681][  0]LogSlate: Took 0.000300 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2020.10.26-07.45.01:694][  0]LogSlate: Took 0.000490 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2020.10.26-07.45.01:785][  0]LogRenderer: Reallocating scene render targets to support 1688x852 Format 10 NumSamples 1 (Frame:1).
+[2020.10.26-07.45.02:010][  0]LogContentBrowser: Native class hierarchy updated for 'HierarchicalLODOutliner' in 0.0006 seconds. Added 0 classes and 0 folders.
+[2020.10.26-07.45.02:010][  0]LogLoad: (Engine Initialization) Total time: 13.61 seconds
+[2020.10.26-07.45.02:010][  0]LogLoad: (Engine Initialization) Total Blueprint compile time: 0.00 seconds
+[2020.10.26-07.45.02:028][  0]AssetCheck: New page: Asset Save: Floor_400x400
+[2020.10.26-07.45.02:028][  0]LogContentValidation: Display: Validating StaticMesh /Game/StarterContent/Architecture/Floor_400x400.Floor_400x400
+[2020.10.26-07.45.02:368][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2020.10.26-07.45.02:417][  1]LogAssetRegistry: Asset discovery search completed in 9.1067 seconds
+[2020.10.26-07.45.02:423][  1]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000004 seconds (updated 0 objects)
+[2020.10.26-07.45.23:792][273]LogSlate: Window 'Add Content to the Project' being destroyed
+[2020.10.26-07.45.44:669][740]LogSlate: Window 'Add Content to the Project' being destroyed
+[2020.10.26-07.46.33:353][ 35]LogDirectoryWatcher: A directory notification failed for 'H:/Edin/Unreal/BlendSpace/Content/Collections/' because it could not be accessed. Aborting watch request...
+[2020.10.26-07.46.33:353][ 35]LogDirectoryWatcher: A directory notification failed for 'H:/Edin/Unreal/BlendSpace/Content/Developers/alumne/Collections/' because it could not be accessed. Aborting watch request...
+[2020.10.26-07.46.33:686][ 36]LogDirectoryWatcher: A directory notification failed for 'H:/Edin/Unreal/BlendSpace/Saved/Collections/' because it could not be accessed. Aborting watch request...
+[2020.10.26-07.52.08:907][ 73]LogSlate: Took 0.000351 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2020.10.26-07.52.36:425][ 73]LogSlate: Window 'Pick Skeleton' being destroyed
+[2020.10.26-07.53.13:462][310]LogAssetEditorSubsystem: Opening Asset editor for BlendSpace /Game/BP/BP_Sevarog.BP_Sevarog
+[2020.10.26-07.53.13:486][310]LogContentBrowser: Native class hierarchy updated for 'SkeletonEditor' in 0.0005 seconds. Added 1 classes and 2 folders.
+[2020.10.26-07.53.13:756][310]LogLinker: Warning: While loading 'H:/Edin/Unreal/BlendSpace/Content/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Mesh/MaskedReaper.uasset' failed to load '/Game/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Materials/MHammerTencentMask': Can't find file.
+[2020.10.26-07.53.13:757][310]LogLinker: Warning: While loading 'H:/Edin/Unreal/BlendSpace/Content/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Mesh/MaskedReaper.uasset' failed to load '/Game/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Materials/MHammerTencentMask': Can't find file.
+[2020.10.26-07.53.13:757][310]LogLinker: Warning: While loading 'H:/Edin/Unreal/BlendSpace/Content/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Mesh/MaskedReaper.uasset' failed to load '/Game/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Materials/MHammerTencentMask': Can't find file.
+[2020.10.26-07.53.13:757][310]LogLinker: Warning: While loading 'H:/Edin/Unreal/BlendSpace/Content/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Mesh/MaskedReaper.uasset' failed to load '/Game/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Materials/MHammerTencentMask': Can't find file.
+[2020.10.26-07.53.13:758][310]LogLinker: Warning: While loading 'H:/Edin/Unreal/BlendSpace/Content/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Mesh/MaskedReaper.uasset' failed to load '/Game/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Materials/MHammerTencentMask': Can't find file.
+[2020.10.26-07.53.13:758][310]LoadErrors: Failed to load /Game/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Materials/MHammerTencentMask.MHammerTencentMask Referenced by MaskedReaper
+[2020.10.26-07.53.13:759][310]LogLinker: Warning: While loading 'H:/Edin/Unreal/BlendSpace/Content/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Mesh/MaskedReaper.uasset' failed to load '/Game/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Materials/MHammerTencentMask': Can't find file.
+[2020.10.26-07.53.13:759][310]LogLinker: Warning: While loading 'H:/Edin/Unreal/BlendSpace/Content/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Mesh/MaskedReaper.uasset' failed to load '/Game/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Materials/MHammerTencentMask': Can't find file.
+[2020.10.26-07.53.13:759][310]LogLinker: Warning: While loading 'H:/Edin/Unreal/BlendSpace/Content/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Mesh/MaskedReaper.uasset' failed to load '/Game/ParagonSevarog/Characters/Heroes/Sevarog/Skins/Tier_1_5/MaskedReaper/Materials/MHammerTencentMask': Can't find file.
+[2020.10.26-07.53.13:859][310]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_2:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2020.10.26-07.53.13:866][310]LogContentBrowser: Native class hierarchy updated for 'PinnedCommandList' in 0.0007 seconds. Added 1 classes and 0 folders.
+[2020.10.26-07.53.14:005][310]LogSkeletalMesh: USkeletalMeshComponent::InitArticulated : Bodies already created (/Engine/Transient.World_2:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) - call TermArticulated first.
+[2020.10.26-07.53.14:574][310]LogContentBrowser: Verbose: The majority of assets in the view are of type: AnimSequence
+[2020.10.26-07.55.02:209][969]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2020.10.26-07.55.02:213][969]LogFileHelpers: Editor autosave (incl. sublevels) for '/Game/StarterContent/Maps/Minimal_Default' took 0.034
+[2020.10.26-07.55.02:214][969]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/BP/BP_Sevarog] ([1] browsable assets)...
+[2020.10.26-07.55.02:262][969]OBJ SavePackage:     Rendered thumbnail for [BlendSpace /Game/BP/BP_Sevarog.BP_Sevarog]
+[2020.10.26-07.55.02:262][969]OBJ SavePackage: Finished generating thumbnails for package [/Game/BP/BP_Sevarog]
+[2020.10.26-07.55.02:263][969]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/BP_Sevarog" FILE="H:/Edin/Unreal/BlendSpace/Saved/Autosaves/Game/BP/BP_Sevarog_Auto1.uasset" SILENT=false AUTOSAVING=true
+[2020.10.26-07.55.02:271][969]LogSavePackage: Moving 'H:/Edin/Unreal/BlendSpace/Saved/BP_Sevarog_Auto166436BA348FABC84BBBE1D859D526B8C.tmp' to 'H:/Edin/Unreal/BlendSpace/Saved/Autosaves/Game/BP/BP_Sevarog_Auto1.uasset'
+[2020.10.26-07.55.02:271][969]LogFileHelpers: Auto-saving content packages took 0.058
+[2020.10.26-07.56.37:634][430]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/BP_Sevarog" FILE="H:/Edin/Unreal/BlendSpace/Content/BP/BP_Sevarog.uasset" SILENT=true
+[2020.10.26-07.56.37:638][430]LogSavePackage: Moving 'H:/Edin/Unreal/BlendSpace/Saved/BP_SevarogD1CD571D42BBA5FADAD9DB8D5404EEF6.tmp' to 'H:/Edin/Unreal/BlendSpace/Content/BP/BP_Sevarog.uasset'
+[2020.10.26-07.56.37:671][430]AssetCheck: New page: Asset Save: BP_Sevarog
+[2020.10.26-07.56.37:671][430]LogContentValidation: Display: Validating BlendSpace /Game/BP/BP_Sevarog.BP_Sevarog
+[2020.10.26-08.02.37:382][831]LogContentBrowser: Verbose: The majority of assets in the view are of type: None
+[2020.10.26-08.02.38:767][882]LogContentBrowser: Verbose: The majority of assets in the view are of type: AnimSequence
+[2020.10.26-08.04.29:711][ 59]LogContentBrowser: Verbose: The majority of assets in the view are of type: None
+[2020.10.26-08.04.31:616][129]LogContentBrowser: Verbose: The majority of assets in the view are of type: AnimSequence
+[2020.10.26-08.04.54:815][  7]LogAnimationCompression: Building Anim DDC data for AnimSequence /Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Fwd.Sprint_Fwd
+[2020.10.26-08.06.35:059][905]LogAnimationCompression: Building Anim DDC data for AnimSequence /Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Run_Right.Run_Right
+[2020.10.26-08.07.02:966][223]LogAnimationCompression: Building Anim DDC data for AnimSequence /Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Rt.Sprint_Rt
+[2020.10.26-08.07.09:248][593]LogAnimationCompression: Building Anim DDC data for AnimSequence /Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Lt.Sprint_Lt
+[2020.10.26-08.07.55:540][378]LogAnimationCompression: Building Anim DDC data for AnimSequence /Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Bwd.Sprint_Bwd
+[2020.10.26-08.09.15:305][523]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2020.10.26-08.09.15:305][523]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2020.10.26-08.09.23:975][825]LogWorld: UWorld::CleanupWorld for World_8, bSessionEnded=true, bCleanupResources=true
+[2020.10.26-08.09.23:975][825]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2020.10.26-08.09.30:934][ 72]LogWorld: UWorld::CleanupWorld for World_9, bSessionEnded=true, bCleanupResources=true
+[2020.10.26-08.09.30:935][ 72]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2020.10.26-08.09.39:472][356]LogWorld: UWorld::CleanupWorld for World_10, bSessionEnded=true, bCleanupResources=true
+[2020.10.26-08.09.39:473][356]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2020.10.26-08.09.49:906][743]LogAssetEditorSubsystem: Opening Asset editor for Skeleton /Game/ParagonSevarog/Characters/Heroes/Sevarog/Meshes/Sevarog_Skeleton.Sevarog_Skeleton
+[2020.10.26-08.09.49:911][743]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_12:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2020.10.26-08.09.49:929][743]LogSkeletalMesh: USkeletalMeshComponent::InitArticulated : Bodies already created (/Engine/Transient.World_12:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) - call TermArticulated first.
+[2020.10.26-08.09.50:344][744]LogRenderer: Reallocating scene render targets to support 1688x1244 Format 10 NumSamples 1 (Frame:1).
+[2020.10.26-08.09.54:468][859]LogAssetEditorSubsystem: Opening Asset editor for SkeletalMesh /Game/ParagonSevarog/Characters/Heroes/Sevarog/Meshes/Sevarog.Sevarog
+[2020.10.26-08.09.54:477][859]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_13:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2020.10.26-08.09.54:511][859]LogSkeletalMesh: USkeletalMeshComponent::InitArticulated : Bodies already created (/Engine/Transient.World_13:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) - call TermArticulated first.
+[2020.10.26-08.09.55:284][859]LogSlate: Took 0.000394 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2020.10.26-08.09.58:581][955]LogWorld: UWorld::CleanupWorld for World_12, bSessionEnded=true, bCleanupResources=true
+[2020.10.26-08.09.58:581][955]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2020.10.26-08.09.59:156][975]LogWorld: UWorld::CleanupWorld for World_13, bSessionEnded=true, bCleanupResources=true
+[2020.10.26-08.09.59:156][975]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2020.10.26-08.10.00:269][ 14]LogSlate: Window 'Sprint' being destroyed
+[2020.10.26-08.10.00:286][ 14]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2020.10.26-08.10.00:286][ 14]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2020.10.26-08.10.00:299][ 14]LogWorld: UWorld::CleanupWorld for World_11, bSessionEnded=true, bCleanupResources=true
+[2020.10.26-08.10.00:299][ 14]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2020.10.26-08.10.00:370][ 14]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2020.10.26-08.10.00:370][ 14]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2020.10.26-08.10.01:800][ 85]LogAssetEditorSubsystem: Opening Asset editor for BlendSpace /Game/BP/BP_Sevarog.BP_Sevarog
+[2020.10.26-08.10.01:809][ 85]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_15:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2020.10.26-08.10.01:910][ 85]LogSkeletalMesh: USkeletalMeshComponent::InitArticulated : Bodies already created (/Engine/Transient.World_15:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) - call TermArticulated first.
+[2020.10.26-08.10.02:330][ 85]LogContentBrowser: Verbose: The majority of assets in the view are of type: AnimSequence
+[2020.10.26-08.12.56:101][846]LogAnimationCompression: Building Anim DDC data for AnimSequence /Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Fwd_Circle_Lt.Sprint_Fwd_Circle_Lt
+[2020.10.26-08.13.27:970][ 25]LogAnimationCompression: Building Anim DDC data for AnimSequence /Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Fwd_Circle_Rt.Sprint_Fwd_Circle_Rt
+[2020.10.26-08.13.52:965][689]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/BP_Sevarog" FILE="H:/Edin/Unreal/BlendSpace/Content/BP/BP_Sevarog.uasset" SILENT=true
+[2020.10.26-08.13.52:973][689]LogSavePackage: Moving 'H:/Edin/Unreal/BlendSpace/Saved/BP_Sevarog5CB4A5984836D6446E7200B223A2C97A.tmp' to 'H:/Edin/Unreal/BlendSpace/Content/BP/BP_Sevarog.uasset'
+[2020.10.26-08.13.52:982][689]AssetCheck: New page: Asset Save: BP_Sevarog
+[2020.10.26-08.13.52:982][689]LogContentValidation: Display: Validating BlendSpace /Game/BP/BP_Sevarog.BP_Sevarog
+[2020.10.26-08.14.18:229][576]LogUObjectHash: Compacting FUObjectHashTables data took   1.25ms
+[2020.10.26-08.14.18:239][576]LogFileHelpers: Editor autosave (incl. sublevels) for '/Game/StarterContent/Maps/Minimal_Default' took 0.044
+[2020.10.26-08.14.18:240][576]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Bwd] ([1] browsable assets)...
+[2020.10.26-08.14.18:273][576]OBJ SavePackage:     Rendered thumbnail for [AnimSequence /Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Bwd.Sprint_Bwd]
+[2020.10.26-08.14.18:273][576]OBJ SavePackage: Finished generating thumbnails for package [/Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Bwd]
+[2020.10.26-08.14.18:305][576]LogSavePackage: Moving 'H:/Edin/Unreal/BlendSpace/Saved/Sprint_Bwd_Auto2C8E97C594C83A520DF4A67BDCDD4996C.tmp' to 'H:/Edin/Unreal/BlendSpace/Saved/Autosaves/Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Bwd_Auto2.uasset'
+[2020.10.26-08.14.18:306][576]LogFileHelpers: Auto-saving content packages took 0.067
+[2020.10.26-08.14.37:149][206]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/BP_Sevarog" FILE="H:/Edin/Unreal/BlendSpace/Content/BP/BP_Sevarog.uasset" SILENT=true
+[2020.10.26-08.14.37:153][206]LogSavePackage: Moving 'H:/Edin/Unreal/BlendSpace/Saved/BP_Sevarog3BA15B1A47FB570A4184ADAF8824BBFB.tmp' to 'H:/Edin/Unreal/BlendSpace/Content/BP/BP_Sevarog.uasset'
+[2020.10.26-08.14.37:161][206]AssetCheck: New page: Asset Save: BP_Sevarog
+[2020.10.26-08.14.37:161][206]LogContentValidation: Display: Validating BlendSpace /Game/BP/BP_Sevarog.BP_Sevarog
+[2020.10.26-08.14.42:851][476]LogSlate: Window 'BP_Sevarog' being destroyed
+[2020.10.26-08.15.19:217][669]LogSlate: Window 'Pick Parent Class' being destroyed
+[2020.10.26-08.16.04:526][ 67]LogSlate: Window 'Pick Parent Class' being destroyed
+[2020.10.26-08.16.33:510][302]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/BS_Sevarog" FILE="H:/Edin/Unreal/BlendSpace/Content/BP/BS_Sevarog.uasset" SILENT=true
+[2020.10.26-08.16.33:530][302]LogSavePackage: Moving 'H:/Edin/Unreal/BlendSpace/Saved/BS_Sevarog4E1BC83241A0410DC6C8C78730A23F72.tmp' to 'H:/Edin/Unreal/BlendSpace/Content/BP/BS_Sevarog.uasset'
+[2020.10.26-08.16.33:695][302]LogUObjectHash: Compacting FUObjectHashTables data took   1.33ms
+[2020.10.26-08.16.33:719][302]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2020.10.26-08.16.33:731][302]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2020.10.26-08.16.33:777][302]AssetCheck: New page: Asset Save: BS_Sevarog
+[2020.10.26-08.16.33:777][302]LogContentValidation: Display: Validating BlendSpace /Game/BP/BS_Sevarog.BS_Sevarog
+[2020.10.26-08.16.38:184][489]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2020.10.26-08.16.38:186][489]LogMetaData: Removing '/Game/BP/BP_Sevarog.BP_Sevarog:UserConstructionScript.K2Node_FunctionEntry_0' ref from Metadata '/Game/BP/BP_Sevarogg.PackageMetaData'
+[2020.10.26-08.16.38:186][489]LogMetaData: Removing '/Game/BP/BP_Sevarog.SKEL_BP_Sevarog_C' ref from Metadata '/Game/BP/BP_Sevarogg.PackageMetaData'
+[2020.10.26-08.16.38:186][489]LogMetaData: Removing '/Game/BP/BP_Sevarog.BP_Sevarog_C' ref from Metadata '/Game/BP/BP_Sevarogg.PackageMetaData'
+[2020.10.26-08.16.38:186][489]LogMetaData: Removing '/Game/BP/BP_Sevarog.BP_Sevarog:EventGraph.K2Node_Event_0' ref from Metadata '/Game/BP/BP_Sevarogg.PackageMetaData'
+[2020.10.26-08.16.38:186][489]LogMetaData: Removing '/Game/BP/BP_Sevarog.BP_Sevarog:EventGraph.K2Node_Event_1' ref from Metadata '/Game/BP/BP_Sevarogg.PackageMetaData'
+[2020.10.26-08.16.38:186][489]LogMetaData: Removing '/Game/BP/BP_Sevarog.BP_Sevarog:EventGraph.K2Node_Event_2' ref from Metadata '/Game/BP/BP_Sevarogg.PackageMetaData'
+[2020.10.26-08.16.38:213][489]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/BP_Sevarog" FILE="H:/Edin/Unreal/BlendSpace/Content/BP/BP_Sevarog.uasset" SILENT=true
+[2020.10.26-08.16.38:220][489]LogSavePackage: Moving 'H:/Edin/Unreal/BlendSpace/Saved/BP_SevarogEBB20FCB4843E8D9B1253FAA6DAF05F9.tmp' to 'H:/Edin/Unreal/BlendSpace/Content/BP/BP_Sevarog.uasset'
+[2020.10.26-08.16.38:307][489]LogUObjectHash: Compacting FUObjectHashTables data took   0.62ms
+[2020.10.26-08.16.38:323][489]LogUObjectHash: Compacting FUObjectHashTables data took   0.75ms
+[2020.10.26-08.16.38:335][489]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2020.10.26-08.16.38:377][489]AssetCheck: New page: Asset Save: BP_Sevarog
+[2020.10.26-08.16.38:377][489]LogContentValidation: Display: Validating Blueprint /Game/BP/BP_Sevarog.BP_Sevarog
+[2020.10.26-08.16.42:520][745]LogUObjectHash: Compacting FUObjectHashTables data took   0.31ms
+[2020.10.26-08.16.42:562][745]LogSavePackage: Moving 'H:/Edin/Unreal/BlendSpace/Saved/Sprint_BwdA6F890E740EC6BC4AE7BC7AFBA208A12.tmp' to 'H:/Edin/Unreal/BlendSpace/Content/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Bwd.uasset'
+[2020.10.26-08.16.42:563][745]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/bp_GameModeBS" FILE="H:/Edin/Unreal/BlendSpace/Content/BP/bp_GameModeBS.uasset" SILENT=true
+[2020.10.26-08.16.42:568][745]LogSavePackage: Moving 'H:/Edin/Unreal/BlendSpace/Saved/bp_GameModeBS7767A0AB40A3E64ED3B327A010E1683F.tmp' to 'H:/Edin/Unreal/BlendSpace/Content/BP/bp_GameModeBS.uasset'
+[2020.10.26-08.16.42:584][745]AssetCheck: New page: Asset Save: multiple assets
+[2020.10.26-08.16.42:584][745]LogContentValidation: Display: Validating AnimSequence /Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Bwd.Sprint_Bwd
+[2020.10.26-08.16.42:585][745]LogContentValidation: Display: Validating Blueprint /Game/BP/bp_GameModeBS.bp_GameModeBS
+[2020.10.26-08.17.53:674][990]LogFactory: FactoryCreateFile: PackFactory with PackFactory (0 0 C:/Program Files/Epic Games/UE_4.25/FeaturePacks/TP_ThirdPersonBP.upack)
+[2020.10.26-08.17.53:728][990]LogPackFactory: Finished extracting 8 files (including 0 errors).
+[2020.10.26-08.17.53:734][990]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/ThirdPersonBP/ThirdPersonOverview.uasset" to "H:/Edin/Unreal/BlendSpace/Content/ThirdPersonBP/ThirdPersonOverview.uasset"
+[2020.10.26-08.17.53:741][990]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/ThirdPersonBP/Blueprints/ThirdPersonCharacter.uasset" to "H:/Edin/Unreal/BlendSpace/Content/ThirdPersonBP/Blueprints/ThirdPersonCharacter.uasset"
+[2020.10.26-08.17.53:748][990]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/ThirdPersonBP/Blueprints/ThirdPersonGameMode.uasset" to "H:/Edin/Unreal/BlendSpace/Content/ThirdPersonBP/Blueprints/ThirdPersonGameMode.uasset"
+[2020.10.26-08.17.53:794][990]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/ThirdPersonBP/Maps/ThirdPersonExampleMap.umap" to "H:/Edin/Unreal/BlendSpace/Content/ThirdPersonBP/Maps/ThirdPersonExampleMap.umap"
+[2020.10.26-08.17.53:822][990]LogPackFactory: Copied "../../../Templates/TP_ThirdPersonBP/Content/ThirdPersonBP/Maps/ThirdPersonExampleMap_BuiltData.uasset" to "H:/Edin/Unreal/BlendSpace/Content/ThirdPersonBP/Maps/ThirdPersonExampleMap_BuiltData.uasset"
+[2020.10.26-08.17.53:880][990]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/ThirdPersonBP/ThirdPersonOverview" FILE="H:/Edin/Unreal/BlendSpace/Content/ThirdPersonBP/ThirdPersonOverview.uasset" SILENT=true
+[2020.10.26-08.17.53:904][990]LogSavePackage: Moving 'H:/Edin/Unreal/BlendSpace/Saved/ThirdPersonOverview561819E6407EACA99BD1C2989AA0186E.tmp' to 'H:/Edin/Unreal/BlendSpace/Content/ThirdPersonBP/ThirdPersonOverview.uasset'
+[2020.10.26-08.17.53:927][990]AssetCheck: New page: Asset Save: ThirdPersonOverview
+[2020.10.26-08.17.53:928][990]LogContentValidation: Display: Validating Blueprint /Game/ThirdPersonBP/ThirdPersonOverview.ThirdPersonOverview
+[2020.10.26-08.18.52:363][917]LogSlate: Window 'Add Content to the Project' being destroyed
+[2020.10.26-08.19.49:151][ 31]LogAnimationCompression: Building Anim DDC data for AnimSequence /Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Fwd_Downhill.Sprint_Fwd_Downhill
+[2020.10.26-08.21.04:469][362]LogAnimationCompression: Building Anim DDC data for AnimSequence /Game/ParagonSevarog/Characters/Heroes/Sevarog/Animations/Sprint_Fwd_Uphill.Sprint_Fwd_Uphill
+[2020.10.26-08.21.04:469][362]LogWorld: UWorld::CleanupWorld for World_17, bSessionEnded=true, bCleanupResources=true
+[2020.10.26-08.21.04:469][362]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2020.10.26-08.21.54:957][196]LogSlate: Prevented a slow task dialog from being summoned while a context menu was open
+[2020.10.26-08.22.15:392][743]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/bp_GameModeBS" FILE="H:/Edin/Unreal/BlendSpace/Content/BP/bp_GameModeBS.uasset" SILENT=true
+[2020.10.26-08.22.15:394][743]LogOutputDevice: Warning: 
+
+Script Stack (0 frames):
+
+[2020.10.26-08.22.16:686][743]LogStats: FPlatformStackWalk::StackWalkAndDump -  1.291 s
+[2020.10.26-08.22.16:686][743]LogOutputDevice: Error: === Handled ensure: ===
+[2020.10.26-08.22.16:686][743]LogOutputDevice: Error: 
+[2020.10.26-08.22.16:686][743]LogOutputDevice: Error: Ensure condition failed: !SeenPaths.Contains(NewPath) [File:D:/Build/++UE4+Licensee/Sync/Engine/Source/Runtime/CoreUObject/Private/Misc/RedirectCollector.cpp] [Line: 222]
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: Found circular redirect from /Game/BP/bp_GameModeBS.bp_GameModeBS_C to /Game/BP/BP_GameModeBS.BP_GameModeBS_C! Returning None instead
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: Stack: 
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6d9c3f3 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab698b7d0 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6cc2b06 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6cdb2de UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab69bf727 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab5eb7522 UE4Editor-Core.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6cd2e33 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6bc01c9 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6b29516 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6c818c7 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6c81e22 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6b2bbd5 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6b29b1c UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6b2962e UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6c818c7 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6c0c525 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:687][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6c81e22 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6b2bbd5 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6b29b1c UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6c0c8b4 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6c0aeea UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6c0a9fb UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffaaa347f70 UE4Editor-Engine.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffaaa347a78 UE4Editor-Engine.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6c60bb2 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6c87eac UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffab6c69f09 UE4Editor-CoreUObject.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa89a4127 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa89a4bac UE4Editor-UnrealEd.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa89e1fe2 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa89de8fe UE4Editor-UnrealEd.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa9218597 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa8d4aad0 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa8d493b5 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa8d5e3c0 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffa98d087b7 UE4Editor-AssetTools.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffa98cb4816 UE4Editor-AssetTools.dll!UnknownFunction []
+[2020.10.26-08.22.16:688][743]LogOutputDevice: Error: [Callstack] 0x00007ffa98d21592 UE4Editor-AssetTools.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa1ff87ed UE4Editor-ContentBrowser.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa20666e2 UE4Editor-ContentBrowser.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa20b3cda UE4Editor-ContentBrowser.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa1fce1fb UE4Editor-ContentBrowser.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffaa1fafacf UE4Editor-ContentBrowser.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffabd34df42 UE4Editor-Slate.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffabd3376cf UE4Editor-Slate.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffabd231f8f UE4Editor-Slate.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffabd33dbe6 UE4Editor-Slate.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffabd33eff8 UE4Editor-Slate.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffabd2499e4 UE4Editor-Slate.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffabd09061b UE4Editor-Slate.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffabd0fd561 UE4Editor-Slate.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffabd0f0f16 UE4Editor-Slate.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffaed127c25 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffaed115c87 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffaed12a609 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffaed1117d0 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffb061fe6d8 USER32.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffb061fe119 USER32.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ffaed12bb24 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2020.10.26-08.22.16:689][743]LogOutputDevice: Error: [Callstack] 0x00007ff75a7368c4 UE4Editor.exe!UnknownFunction []
+[2020.10.26-08.22.16:690][743]LogOutputDevice: Error: [Callstack] 0x00007ff75a74ba7c UE4Editor.exe!UnknownFunction []
+[2020.10.26-08.22.16:690][743]LogOutputDevice: Error: [Callstack] 0x00007ff75a74bb5a UE4Editor.exe!UnknownFunction []
+[2020.10.26-08.22.16:690][743]LogOutputDevice: Error: [Callstack] 0x00007ff75a75e31d UE4Editor.exe!UnknownFunction []
+[2020.10.26-08.22.16:690][743]LogOutputDevice: Error: [Callstack] 0x00007ff75a76145a UE4Editor.exe!UnknownFunction []
+[2020.10.26-08.22.16:690][743]LogOutputDevice: Error: [Callstack] 0x00007ffb04d27034 KERNEL32.DLL!UnknownFunction []
+[2020.10.26-08.22.16:690][743]LogOutputDevice: Error: [Callstack] 0x00007ffb06d1cec1 ntdll.dll!UnknownFunction []
+[2020.10.26-08.22.16:690][743]LogOutputDevice: Error: 
